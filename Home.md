@@ -1,6 +1,5 @@
 1. 
-Nombre de la columna: index
-Tipo de dato: Numero Entero
+Nombre de la columna: index > Tipo de dato: Numero Entero
 Propósito: Indicar el orden de las películas en el dataset en cuestión.
 Observaciones: 
 ***
