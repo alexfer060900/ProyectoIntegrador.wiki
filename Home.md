@@ -2,10 +2,8 @@
 Nombre de la columna: index | Tipo de dato: Numero Entero | Propósito: Indicar el orden de las películas en el dataset en cuestión.| Observaciones: 
 ***
 2. 
-Nombre de la columna: budget 
-Tipo de dato: Numero Entero
-Propósito: Indicar el presupuesto utilizado para la producción de la película.
-Observaciones: Algunos datos son 0, dato que no puede ser cierto, por lo tanto observamos que hay datos faltantes en el dataset.
+Nombre de la columna: budget | Tipo de dato: Numero Entero | Propósito: Indicar el presupuesto utilizado para la producción de la película.
+| Observaciones: Algunos datos son 0, dato que no puede ser cierto, por lo tanto observamos que hay datos faltantes en el dataset.
 
 ***
 
