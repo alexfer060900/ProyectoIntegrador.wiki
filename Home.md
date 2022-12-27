@@ -2,6 +2,8 @@
 Nombre de la columna: index
 Tipo de dato: Numero Entero
 Propósito: Indicar el orden de las películas en el dataset en cuestión.
+***
+
 Observaciones: 
 2. 
 Nombre de la columna: budget
@@ -108,11 +110,17 @@ Nombre de la columna: cast
 Tipo de dato: Cadena de texto 
 Propósito: Indicar los nombres de los actores que interpretaron en la película.
 Observaciones: Los nombres no están divididos correctamente, no tienen separadores.
+
+***
+
 23.
 Nombre de la columna: crew
 Tipo de dato: Archivo Json
 Propósito: Indicar los participantes tras camaras que participaron en la produccion de la pelicula. 
 Observaciones: El archivo Json incluye el nombre, genero, departamento en el que trabaja, su trabajo y un identificativo.
+
+***
+
 24. 
 Nombre de la columna: director
 Tipo de dato: Cadena de texto
