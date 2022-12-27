@@ -8,10 +8,10 @@ Nombre de la columna: budget | Tipo de dato: Numero Entero | Propósito: Indicar
 ***
 
 3. 
-Nombre de la columna: genres
-Tipo de dato: Cadena de texto
-Propósito: Indicar el o los géneros a los que esta asociada la película.
-Observaciones:
+Nombre de la columna: genres 
+| Tipo de dato: Cadena de texto
+| Propósito: Indicar el o los géneros a los que esta asociada la película.
+| Observaciones:
 
 ***
 
